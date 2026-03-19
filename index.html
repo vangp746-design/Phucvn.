@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Phucvn Management</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header">
+    <div class="header-left">
+        <div class="logo">
+            <img src="logo.png" alt="logo">
+         </div>
+        <div class="title">
+            <h1>PHUCVN MANAGEMENT</h1>
+            <p>Hệ thống quản lý nhân sự</p>
+        </div>
+    </div>
+</header>
+
+<div class="container">
+
+    <!-- FORM -->
+    <div class="form">
+        <input id="name" placeholder="Tên">
+        <input id="id" placeholder="ID">
+        <select id="rank"></select>
+        <button onclick="addMember()">Thêm</button>
+    </div>
+
+    <!-- STATS -->
+    <div class="stats">
+        <div class="card">
+            <p>Tổng Member</p>
+            <h2 id="total">0</h2>
+        </div>
+        <div class="card">
+            <p>Cấp cao</p>
+            <h2 id="high">0</h2>
+        </div>
+    </div>
+
+    <!-- TABLE -->
+    <div class="table-box">
+        <table>
+            <thead>
+                <tr>
+                    <th>#</th>
+                    <th>Tên</th>
+                    <th>ID</th>
+                    <th>Cấp bậc</th>
+                    <th>Level</th>
+                    <th>Xóa</th>
+                </tr>
+            </thead>
+            <tbody id="list"></tbody>
+        </table>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
